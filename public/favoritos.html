@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meus Favoritos — RealMusic.Online</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="favoritos">
+
+  <header>
+    <a class="logo" href="index.html">RealMusic<span>.Online</span></a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="index.html#generos">Gêneros</a>
+      <a href="favoritos.html" style="color:#f0b429;">⭐ Favoritos</a>
+    </nav>
+    <div id="areaLogin">
+      <a href="modulos/login/index.html" class="cta" id="btnEntrar">Entrar</a>
+      <span id="infoUsuario" style="display:none; color:#fff; font-size:13px; align-items:center; gap:10px;">
+        Olá, <strong id="nomeUsuario"></strong>
+        <button class="cta" id="btnSair" onclick="logoutUser()">Sair</button>
+      </span>
+    </div>
+  </header>
+
+  <main style="padding:32px 24px;">
+    <div class="section-header" style="margin-bottom:28px;">
+      <h2 id="tituloUsuario">Meus Favoritos</h2>
+      <p>Gêneros que você marcou como favoritos</p>
+      <div class="section-divider"></div>
+    </div>
+
+    <p id="msgVazio" style="display:none; color:#666; text-align:center; margin-top:40px;">
+      Você ainda não tem favoritos. <a href="index.html">Explore os gêneros</a> e favorite os que gostar!
+    </p>
+
+    <div class="row g-3" id="listaFavoritos"></div>
+  </main>
+
+  <footer>
+    <p>copyright &copy; 2026 RealMusic.Online</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/login.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
